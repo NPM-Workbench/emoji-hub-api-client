@@ -2,6 +2,7 @@
 ![npm](https://img.shields.io/npm/v/emoji-hub-api-client)
 ![downloads](https://img.shields.io/npm/dw/emoji-hub-api-client)
 ![license](https://img.shields.io/npm/l/emoji-hub-api-client)
+![NPM Unpacked Size](https://img.shields.io/npm/unpacked-size/emoji-hub-api-client)
 # Emoji Hub API Client
 
 A lightweight JavaScript/TypeScript client for the EmojiHub API (https://github.com/cheatsnake/emojihub), providing easy access to emojis by category, group, search, and random selection. This package is ESM-only and works in modern browsers and Node.js 18+ environments that support the Fetch API.
